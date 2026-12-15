@@ -14,7 +14,7 @@ This project analyses historical crypto and DeFi security incidents to understan
   - Impact: `amount` (USD lost), `returnedFunds`, `recovery_status`, `loss_severity_tier`, `bridgeHack`
 
 ## Task type
-[Exploratory analysis and visualisation. Machine learning task: classification / regression, target = ...]
+data analysis and visualisation.
 
 ## Repository structure
 - `data/raw/`: original dataset (never modified)
