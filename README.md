@@ -1,7 +1,7 @@
 # DeFi & Crypto Smart Contract Hacks: Analysis
 
 ## Project goal
-This project analyses historical crypto and DeFi security incidents to understand when attacks happen, which attack types are most common and most costly, which blockchains are hit most, and how often stolen funds are recovered. [Add one sentence on the prediction task once the modelling is done.]
+This project analyses historical crypto and DeFi security incidents to understand when attacks happen, which attack types are most common and most costly, which blockchains are hit most, and how often stolen funds are recovered. 
 
 ## Dataset
 - **Source:** https://www.kaggle.com/datasets/luthfimuthathohirin/crypto-smart-contract-hacks
@@ -21,7 +21,7 @@ data analysis and visualisation.
 - `data/clean/`: cleaned dataset (`hacks_clean.csv`)
 - `notebooks/01_data_cleaning.ipynb`: inspection and cleaning
 - `notebooks/02_visualization.ipynb`: matplotlib charts
-- `notebooks/03_modeling.ipynb`: [add when done]
+- `notebooks/03_modeling.ipynb`: 
 - `figures/`: saved charts
 
 ## Data cleaning summary
